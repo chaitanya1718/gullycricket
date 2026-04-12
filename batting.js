@@ -1,3 +1,4 @@
+console.log("script loaded");
 document.getElementById("user-form").addEventListener('submit',function(event){
     event.preventDefault();
     const userInput=document.getElementById("user-inp").value;
